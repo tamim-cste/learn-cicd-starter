@@ -1,15 +1,15 @@
 name: ci
 
 on:
-  push:
-    branches: [main, addtests]
+  #push:
+   # branches: [main, addtests]
   pull_request:
     branches: [main]
   workflow_dispatch:
 
-concurrency:
-  group: ci-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+#concurrency:
+ # group: ci-${{ github.workflow }}-${{ github.ref }}
+  #cancel-in-progress: true
 
 jobs:
   tests:
