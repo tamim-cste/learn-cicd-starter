@@ -24,6 +24,7 @@ jobs:
         uses: actions/setup-go@v6
         with:
           go-version: '1.27.4'
-
+      - name: Style
+        run: test -z $(go fmt ./...)
       - name: Run tests
         run: go test -cover ./...
