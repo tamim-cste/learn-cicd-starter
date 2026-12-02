@@ -2,7 +2,7 @@ name: ci
 
 on:
   push:
-   branches: [addtest]
+   branches: [addtests]
   pull_request:
     branches: [main]
 
